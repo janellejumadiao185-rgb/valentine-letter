@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d20">
+<title>Valentine Letter — A Little Surprise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <div class="project-label"><span class="live-dot"></span> VALENTINE LETTER <b>HTML · CSS · JS</b></div>
+  <div class="browser">
+    <div class="browser-bar"><div class="traffic"><i></i><i></i><i></i></div><span>localhost / a-little-surprise</span><span class="browser-heart">♡</span></div>
+    <main class="love-window">
+      <div class="moon">☾</div><div class="tiny-stars">✦　✧　·　✦　·　♡　✧　✦</div>
+      <div class="hearts" id="hearts"></div>
+      <p class="eyebrow">A LITTLE SOMETHING JUST FOR YOU</p>
+      <div class="envelope-wrap" id="envelope" role="button" tabindex="0" aria-label="Open envelope">
+        <div class="envelope"><div class="flap"></div><div class="envelope-heart">♥</div><div class="envelope-letter"></div></div>
+      </div>
+      <h1 id="heading"><span>♥</span> Letter For You <span>♥</span></h1>
+      <p class="subtitle" id="subtitle">A tiny surprise, wrapped with love.</p>
+      <div class="bow-area">
+        <div class="target-glow"></div>
+        <svg class="bow-svg" viewBox="0 0 170 110" aria-hidden="true">
+          <path d="M25 12 Q-5 55 25 98" fill="none" stroke="#986039" stroke-width="7" stroke-linecap="round"/>
+          <path d="M25 12 Q82 55 25 98" fill="none" stroke="#d39a59" stroke-width="4"/>
+          <path d="M25 55 L145 55" stroke="#9b663e" stroke-width="2"/>
+          <path d="M137 47 L151 55 L137 63" fill="none" stroke="#9b663e" stroke-width="2"/>
+        </svg>
+        <div class="arrow" id="arrow"></div><button class="shoot-button" id="shootBtn" aria-label="Shoot Cupid's arrow"></button>
+      </div>
+      <p class="instruction" id="instruction">Tap the bow to send a little love <span>💘</span></p>
+      <section class="letter" id="letter" aria-hidden="true">
+        <div class="letter-paper">
+          <button class="close-x" id="closeLetter" aria-label="Close letter">×</button>
+          <div class="letter-heart">♡</div><p class="letter-date">A NOTE FROM THE HEART</p>
+          <h2>To someone special,</h2>
+          <p class="letter-body" id="letterBody"></p>
+          <p class="signature">With love, always ♡</p>
+          <button class="soft-button" id="replayTyping">Read it again</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <section class="extras">
+    <div class="section-heading"><p class="eyebrow">A FEW LITTLE REMINDERS</p><h2>Reasons you're special <span>♡</span></h2></div>
+    <div class="reason-grid">
+      <article class="reason-card"><div>🌷</div><h3>Your kindness</h3><p>Little thoughtful things can make a big difference.</p></article>
+      <article class="reason-card"><div>✨</div><h3>Your sparkle</h3><p>You bring your own kind of light wherever you go.</p></article>
+      <article class="reason-card"><div>💗</div><h3>Just being you</h3><p>You don't have to be anyone else to be appreciated.</p></article>
+    </div>
+    <div class="wish-box"><span class="wish-star">✧</span><p id="wishText">Click below for a little wish.</p><button id="wishBtn" class="soft-button">Make a wish ✨</button></div>
+  </section>
+  <div class="code-cards">
+    <article class="code-card"><h3>HTML</h3><small>&lt;!-- the love letter --&gt;</small><pre><code>&lt;main class="love-window"&gt;
+  &lt;div class="envelope"&gt;♡&lt;/div&gt;
+  &lt;h1&gt;Letter For You&lt;/h1&gt;
+  &lt;button id="shootBtn"&gt;Send love&lt;/button&gt;
+&lt;/main&gt;</code></pre></article>
+    <article class="code-card"><h3>CSS</h3><small>/* soft colors + animation */</small><pre><code>:root {
+  --cream: #fff1e5;
+  --coral: #d09773;
+  --rose: #e66b88;
+}
+.envelope {
+  border: 5px solid var(--coral);
+  animation: float 3s infinite;
+}</code></pre></article>
+    <article class="code-card"><h3>JavaScript</h3><small>// make a little magic</small><pre><code>shootBtn.onclick = () => {
+  animateArrow();
+  openLetter();
+  rainHearts(30);
+};</code></pre></article>
+  </div>
+  <footer class="page-footer">Made with <span>♥</span> and a little bit of magic.</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
